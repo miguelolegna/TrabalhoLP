@@ -16,7 +16,8 @@
  * @param argv Argumentos da linha de comandos.
  * @return 0 se terminar normalmente.
  */
-int main(int argc, char *argv[])
+int main(int argc, char *argv
+    [])
 {
     int vetor[TAMANHO];
     int matriz[TAMANHO][TAMANHO];

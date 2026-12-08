@@ -1,0 +1,20 @@
+CC = gcc
+CFLAGS = -Wall -Wextra -std=c99
+TARGET = programa
+OBJS = main-team-x.o functions-team-x.o
+
+all: $(TARGET)
+
+$(TARGET): $(OBJS)
+	$(CC) $(CFLAGS) -o $(TARGET) $(OBJS)
+
+main-team-1.o: main-team-1.c functions-team-1.h
+	$(CC) $(CFLAGS) -c main-team-1.c
+
+functions-team-1.o: functions-team-1.c functions-team-1.h
+	$(CC) $(CFLAGS) -c functions-team-1.c
+
+clean:
+	rm -f $(OBJS) $(TARGET)
+
+.PHONY: all clean

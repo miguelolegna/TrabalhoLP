@@ -1,0 +1,12 @@
+PROJECT_NAME           = "LP A1AC2C - Team 1"
+OUTPUT_DIRECTORY       = .
+INPUT                  = main-team-1.c functions-team-1.c functions-team-1.h
+OPTIMIZE_OUTPUT_FOR_C  = YES
+EXTRACT_ALL            = YES
+EXTRACT_STATIC         = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+SOURCE_BROWSER         = YES
+INPUT_ENCODING         = UTF-8
+

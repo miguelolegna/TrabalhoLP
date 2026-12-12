@@ -22,7 +22,6 @@ test: $(TARGET)
 
 clean:
 	rm -f $(OBJS) $(TARGET)
-	rm -rf html
 
 .PHONY: all clean
 
